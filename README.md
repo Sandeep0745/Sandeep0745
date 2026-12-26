@@ -16,6 +16,14 @@ B.Tech in Computer Science and Engineering (Cyber Security) · IIIT Kottayam · 
 | **CodeChef** | 3-Star | — |
 | **AtCoder** | 4 Kyu | — |
 
+### Open Source Contributions
+
+| Project | Contribution | Status |
+| :--- | :--- | :--- |
+| **[fastapi-pagination](https://github.com/uriyyo/fastapi-pagination)** | [Keep `Link` headers set by the endpoint](https://github.com/uriyyo/fastapi-pagination/pull/2185): pagination link headers no longer overwrite the application's own, with a test covering both customizers | Merged, Dec 2026 |
+
+[All my merged pull requests](https://github.com/search?q=author%3ASandeep0745+is%3Apr+is%3Amerged+-user%3ASandeep0745&type=pullrequests)
+
 ### Leadership
 
 **Core Team Member · BetaLabs** | **Student Placement Coordinator · IIIT Kottayam** | **Google Gemini Student Ambassador** | **IMC Prosperity 4 Campus Ambassador**
